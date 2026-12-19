@@ -1,0 +1,42 @@
+:root{--bg:#f6f2ea;--ink:#16130f;--mute:#6a625a;--acc:#d9480f;--rule:#cfc7ba}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI","Noto Sans KR","Malgun Gothic",sans-serif}
+a{color:var(--ink);text-decoration-color:var(--acc);text-underline-offset:3px}
+a:hover{color:var(--acc)}
+.w{max-width:960px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--ink)}
+header .w{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:baseline;justify-content:space-between;padding-top:18px;padding-bottom:14px}
+.mark{font-weight:900;letter-spacing:.22em;font-size:20px;text-decoration:none}
+nav a{margin-right:20px;text-decoration:none;font-size:15px;letter-spacing:.04em}
+nav a:last-child{margin-right:0}
+nav a:hover{text-decoration:underline;text-decoration-color:var(--acc)}
+.hero{padding:88px 0 72px}
+.hero h1{font-size:clamp(36px,7vw,72px);line-height:1.04;margin:0;max-width:14em;letter-spacing:-.02em}
+.hero h1 em{font-style:normal;color:var(--acc)}
+.hero p{margin:24px 0 0;color:var(--mute);max-width:34em}
+section{padding:56px 0;border-top:1px solid var(--rule)}
+h2{font-size:13px;letter-spacing:.2em;text-transform:uppercase;margin:0 0 28px;color:var(--acc)}
+.game{border:1px solid var(--ink);padding:28px;max-width:640px;clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,22px 100%,0 calc(100% - 22px));background:#fffdf8}
+.game h3{margin:0;font-size:26px;line-height:1.2}
+.game .ko{color:var(--mute);margin:2px 0 14px}
+.tag{display:inline-block;margin-top:6px;padding:3px 10px;background:var(--ink);color:var(--bg);font-size:13px;letter-spacing:.06em;clip-path:polygon(0 0,100% 0,calc(100% - 8px) 100%,0 100%)}
+.about p{max-width:36em;margin:0 0 14px}
+.ko{font-size:.95em}
+footer{border-top:1px solid var(--ink);padding:28px 0 40px;font-size:13.5px;color:var(--mute)}
+footer p{margin:2px 0}
+/* privacy */
+.doc{padding:48px 0 24px;max-width:720px}
+.doc h1{font-size:clamp(30px,5vw,44px);line-height:1.1;margin:0 0 8px}
+.doc h2{font-size:18px;letter-spacing:0;text-transform:none;color:var(--ink);border-top:1px solid var(--rule);padding-top:22px;margin:36px 0 12px}
+.doc h2 span{color:var(--acc);margin-right:8px}
+.doc ul{padding-left:20px}
+.doc li{margin:6px 0}
+.lang{margin:16px 0 0;font-size:15px}
+.lang a{margin-right:18px}
+.meta{color:var(--mute);font-size:15px}
+.doc+.doc{border-top:2px solid var(--ink);margin-top:40px}
+table{border-collapse:collapse;width:100%;font-size:15px;display:block;overflow-x:auto}
+th,td{border-bottom:1px solid var(--rule);padding:8px 10px 8px 0;text-align:left;vertical-align:top}
+th{border-bottom-color:var(--ink)}
+@media(max-width:600px){body{font-size:16px}.hero{padding:56px 0 48px}section{padding:40px 0}.game{padding:20px}}
